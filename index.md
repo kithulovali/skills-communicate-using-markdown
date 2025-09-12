@@ -11,7 +11,9 @@ int main{
 git pull origin main
 }
 ```
-
+- [X] first number
+- [X] second number
+- [ ] third number
 
 ![My image ](https://octodex.github.com/images/yaktocat.png)
 
@@ -30,5 +32,6 @@ git pull origin main
 
 
 markdown laring
+
 
 
